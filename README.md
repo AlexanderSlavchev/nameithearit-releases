@@ -11,7 +11,7 @@ NameItHearIt is an instrument plug-in for the Mac. You type what you want to hea
 
 The installer is signed and notarized. Close your DAW before installing a new version.
 
-## Recorded instruments (optional, about 5 GB)
+## Recorded instruments (optional, about 4 GB)
 
 The Sampler engine plays recordings of real instruments. They come as three more installers on the same
 release page; install any or all of them the same way, in any order:
